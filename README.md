@@ -1,1 +1,6 @@
-# Laboratorio_SC302_Documentacion_JN_Jurgen
+# Laboratorio\_SC302\_Documentacion\_JN\_Jurgen
+
+
+
+Esta es mi primera práctica con GitHub
+
